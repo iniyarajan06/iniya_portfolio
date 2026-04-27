@@ -83,7 +83,7 @@ const Hero = () => {
               <img 
                 src="/profile.png" 
                 alt="Iniya Rajan" 
-                className="absolute inset-[6px] w-[calc(100%-12px)] h-[calc(100%-12px)] object-cover rounded-full border-4 border-deep-navy z-10"
+                className="absolute inset-[6px] w-[calc(100%-12px)] h-[calc(100%-12px)] object-cover object-top rounded-full border-4 border-deep-navy z-10"
               />
             </div>
           </motion.div>

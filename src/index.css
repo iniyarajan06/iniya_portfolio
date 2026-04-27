@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #0A0F1F;
+  --color-electric-blue: #3B82F6;
+  --color-violet: #8B5CF6;
+  --color-cyan-glow: #06B6D4;
+}
+
+body {
+  @apply bg-deep-navy text-white antialiased min-h-screen selection:bg-electric-blue selection:text-white;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f1f;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
+
+/* Glassmorphism Classes */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(30, 41, 59, 0.4) 0%, rgba(15, 23, 42, 0.4) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.glow-blue {
+  box-shadow: 0 0 15px 0px rgba(59, 130, 246, 0.3);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 15px 0px rgba(6, 182, 212, 0.3);
+}
+
+.glow-violet {
+  box-shadow: 0 0 15px 0px rgba(139, 92, 246, 0.3);
+}
+
+/* Base resets or anything else tailwind leaves untouched */
+html {
+  scroll-behavior: smooth;
+}
